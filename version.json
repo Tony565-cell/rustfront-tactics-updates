@@ -1,6 +1,7 @@
 {
   "version": "10.16.35",
+  "buildCode": 101636,
   "name": "RUSTFRONT TACTICS v10.16.35",
-  "notes": "Mejoras visuales de armamentos y optimización de detalles para móviles.",
-  "downloadUrl": "https://github.com/Tony565-cell/rustfront-tactics-android/releases/download/v10.16.35/app-debug.1.apk"
+  "notes": "Multijugador: selector de mapas grandes, inicio de partida compartido y posiciones aleatorias de bases.",
+  "downloadUrl": "https://github.com/Tony565-cell/rustfront-tactics-android/releases/download/v10.16.35/RUSTFRONT-TACTICS-v10.16.35-build2.apk"
 }
